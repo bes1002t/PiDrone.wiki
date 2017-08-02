@@ -1,3 +1,3 @@
-# Welcome to the PiDronePlatform wiki!
+# Welcome to the PiDrone wiki!
 # [Hardware](https://github.com/bes1002t/PiDronePlatform/wiki/Hardware)
 # [Software](https://github.com/bes1002t/PiDronePlatform/wiki/Software)
