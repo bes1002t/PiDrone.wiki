@@ -1,1 +1,3 @@
-How to contribute
+Build System: Cargo
+
+Dependency Management: Rustup
