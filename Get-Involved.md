@@ -1,3 +1,3 @@
 Build System: Cargo
 
-Dependency Management: Rustup
+Compiler Dependency Management: Rustup
