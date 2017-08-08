@@ -15,6 +15,7 @@ Control the motor speed with ESCs:
 * https://www.raspberrypi.org/forums/viewtopic.php?t=46732
 * http://www.rototron.info/raspberry-pi-esc-motor-tutorial/
 * https://raspberrypi.stackexchange.com/questions/41263/project-needs-multiple-pwm
+* https://solenerotech1.wordpress.com/2013/09/09/tutorialhow-to-control-a-brushless-motor-with-raspberry-pi/
 
 How to design the perfect drone frame:
 * https://oscarliang.com/mini-quad-frame-basics/
