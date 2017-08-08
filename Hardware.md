@@ -2,7 +2,7 @@
 ### Motor:
 * https://www.amazon.de/MT2213-Brushless-Motor-Quadrocopter-Propeller/dp/B00DK9JCYS/ref=cm_cr_arp_d_product_top?ie=UTF8
 
-### ESC:
+### ESC (Electronic Speed Controller):
 * https://www.amazon.de/GoolRC-SimonK-Firmware-Brushless-Copter/dp/B01N7I3Y3T/ref=sr_1_fkmr2_3?ie=UTF8&qid=1497952994&sr=8-3-fkmr2&keywords=HobbyKing+30A+ESC+3A+UBEC
 
 ### Battery:
