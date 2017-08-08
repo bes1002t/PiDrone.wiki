@@ -13,6 +13,7 @@ How to decide which motor:
 
 Control the motor speed:
 * https://www.raspberrypi.org/forums/viewtopic.php?t=46732
+* http://www.rototron.info/raspberry-pi-esc-motor-tutorial/
 
 How to design the perfect drone frame:
 * https://oscarliang.com/mini-quad-frame-basics/
