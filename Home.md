@@ -11,9 +11,10 @@ Physical fundamentals for drones:
 How to decide which motor:
 * https://oscarliang.com/quadcopter-motor-propeller/
 
-Control the motor speed:
+Control the motor speed with ESCs:
 * https://www.raspberrypi.org/forums/viewtopic.php?t=46732
 * http://www.rototron.info/raspberry-pi-esc-motor-tutorial/
+* https://raspberrypi.stackexchange.com/questions/41263/project-needs-multiple-pwm
 
 How to design the perfect drone frame:
 * https://oscarliang.com/mini-quad-frame-basics/
