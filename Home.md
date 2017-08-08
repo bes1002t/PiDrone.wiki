@@ -5,10 +5,17 @@
 * https://github.com/PenguPilot/wiki/wiki/PiCopter
 
 ### Related Links
-Physical fundamentals for drones: https://oscarliang.com/build-a-quadcopter-beginners-tutorial-1/
+Physical fundamentals for drones:
+* https://oscarliang.com/build-a-quadcopter-beginners-tutorial-1/
 
-How to decide which motor: https://oscarliang.com/quadcopter-motor-propeller/
+How to decide which motor:
+* https://oscarliang.com/quadcopter-motor-propeller/
 
-How to design the perfect drone frame: https://oscarliang.com/mini-quad-frame-basics/
+Control the motor speed:
+* https://www.raspberrypi.org/forums/viewtopic.php?t=46732
 
-How to decide which flight controller (for us it is the Raspberry Pi): https://oscarliang.com/best-flight-controller-quad-hex-copter/
+How to design the perfect drone frame:
+* https://oscarliang.com/mini-quad-frame-basics/
+
+How to decide which flight controller (for us it is the Raspberry Pi):
+* https://oscarliang.com/best-flight-controller-quad-hex-copter/
