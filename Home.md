@@ -1,4 +1,11 @@
 # Welcome to the PiDrone wiki!
-# [Hardware](https://github.com/bes1002t/PiDronePlatform/wiki/Hardware)
-# [Software](https://github.com/bes1002t/PiDronePlatform/wiki/Software)
-# [Get Involved](https://github.com/bes1002t/PiDrone/wiki/Get-Involved)
+
+### Tutorials for PiDrones
+* http://www.instructables.com/id/The-Drone-Pi/
+* https://github.com/PenguPilot/wiki/wiki/PiCopter
+
+### Related Links
+Physical fundamentals for drones: https://oscarliang.com/build-a-quadcopter-beginners-tutorial-1/
+How to decide which motor: https://oscarliang.com/quadcopter-motor-propeller/
+How to design the perfect drone frame: https://oscarliang.com/mini-quad-frame-basics/
+How to decide which flight controller (for us it is the Raspberry Pi): https://oscarliang.com/best-flight-controller-quad-hex-copter/
