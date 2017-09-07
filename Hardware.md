@@ -1,4 +1,8 @@
 # Hardware Components
+
+### Flightcontroller
+* Raspberry Pi Zero
+
 ### Motor and ESCs (Electronic Speed Controller):
 * https://www.amazon.de/gp/product/B00XQYTZQ2/ref=oh_aui_detailpage_o01_s02?ie=UTF8&psc=1
 
