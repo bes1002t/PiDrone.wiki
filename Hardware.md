@@ -14,6 +14,7 @@
 
 ### Other Sensors (gyroscope, compass, accelerometer):
 * https://www.amazon.de/gp/product/B01N5WKGAB/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
+* https://cdn-shop.adafruit.com/datasheets/HMC5883L_3-Axis_Digital_Compass_IC.pdf
 
 # Not bought yet
 ### Sensors (ultrasonic):
