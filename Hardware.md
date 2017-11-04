@@ -16,6 +16,7 @@
 * https://www.amazon.de/gp/product/B01N5WKGAB/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
 * https://cdn-shop.adafruit.com/datasheets/HMC5883L_3-Axis_Digital_Compass_IC.pdf
 https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf
+https://www.invensense.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf
 
 # Not bought yet
 ### Sensors (ultrasonic):
