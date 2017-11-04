@@ -5,5 +5,5 @@
 * http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html
 * https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=20852
 
-## Sensor sample:
+#### Sensor sample:
 *https://github.com/kriswiner/MPU6050/blob/master/MPU6050BasicExample.ino
